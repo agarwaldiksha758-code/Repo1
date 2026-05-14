@@ -1,0 +1,12 @@
+ Volume in drive C is OS
+ Volume Serial Number is F625-038C
+
+ Directory of C:\Users\Diksha\OneDrive\Desktop\MYPRoject
+
+14-05-2026  22:42    <DIR>          .
+13-05-2026  23:01    <DIR>          ..
+13-05-2026  22:27               399 index.html
+14-05-2026  22:42                 0 love.txt
+13-05-2026  22:08                14 readme.txt
+               3 File(s)            413 bytes
+               2 Dir(s)  112,355,373,056 bytes free
